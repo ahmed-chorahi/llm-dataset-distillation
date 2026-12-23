@@ -1,0 +1,10 @@
+{"instruction": "What is Python?", "output": "Python is a high level programming language."}
+{"instruction": "Define overfitting.", "output": "A model memorises training data and generalises poorly."}
+{"instruction": "What is a CNN?", "output": "A network that uses convolution filters for grid data."}
+{"instruction": "What is tokenization?", "output": "Splitting text into smaller units called tokens."}
+{"instruction": "Explain RAG.", "output": "Retrieve relevant documents and give them to a language model."}
+{"instruction": "What is fine-tuning?", "output": "Further training a pretrained model on task data."}
+{"instruction": "What does GPU stand for?", "output": "It stands for graphics processing unit."}
+{"instruction": "What is a transformer?", "output": "An architecture built around self attention layers."}
+{"instruction": "What is Python?", "output": "Python is a high level programming language."}
+{"instruction": "Say hi", "output": ""}
